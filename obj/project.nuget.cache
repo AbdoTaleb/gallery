@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "KGSXCEpdvM4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Abdot\\source\\repos\\GalleryProject\\GalleryProject\\GalleryProject.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Abdot\\.nuget\\packages\\fsharp.core\\9.0.300\\fsharp.core.9.0.300.nupkg.sha512"
+  ],
+  "logs": []
+}
